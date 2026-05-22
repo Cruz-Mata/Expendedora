@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Expendedora", "Expendedora\Expendedora.csproj", "{F4CC7A37-4D7C-42D6-BB90-BAD51641C179}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4CC7A37-4D7C-42D6-BB90-BAD51641C179}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4CC7A37-4D7C-42D6-BB90-BAD51641C179}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4CC7A37-4D7C-42D6-BB90-BAD51641C179}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4CC7A37-4D7C-42D6-BB90-BAD51641C179}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C3DE818-6F95-45E0-A262-61DAFCDEA465}
+	EndGlobalSection
+EndGlobal
